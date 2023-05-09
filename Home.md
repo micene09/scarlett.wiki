@@ -1,38 +1,3 @@
-<img src="https://github.com/Micene09/scarlett/blob/master/assets/hero.jpg?raw=true">
-
-> A strongly typed, TypeScript powered, with zero dependencies, rest client library based on Fetch API.
-
-<!-- omit in toc -->
-## Summary
-
-- [Installation](#installation)
-	- [Required Polyfills](#required-polyfills)
-	- [Different builds](#different-builds)
-- [Basic Usage](#basic-usage)
-- [Advanced usage](#advanced-usage)
-	- [Extending](#extending)
-	- [Importing extras](#importing-extras)
-	- [RestOptions as rest client builder](#restoptions-as-rest-client-builder)
-	- [Cache System](#cache-system)
-- [API in depth](#api-in-depth)
-	- [RestClient](#restclient)
-		- [Instance](#instance)
-		- [IRequestOptionsGlobals](#irequestoptionsglobals)
-		- [request()](#request)
-		- [HttpMethod shortcut methods](#httpmethod-shortcut-methods)
-		- [optionsOverride() method](#optionsoverride-method)
-		- [Response Object](#response-object)
-		- [request](#request-1)
-	- [Built-in in-memory Cache System](#built-in-in-memory-cache-system)
-	- [RestOptions](#restoptions)
-	- [RestError](#resterror)
-		- [The `constructor`:](#the-constructor)
-		- [Instance properties:](#instance-properties)
-- [Testing](#testing)
-- [Inspired by...](#inspired-by)
-- [Why this name?](#why-this-name)
-
-
 ## Installation
 
 `npm i scarlett`
